@@ -1,2 +1,4 @@
 /node_modules
 /.env
+CHANGELOG.md
+voice.db
